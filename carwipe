@@ -1,0 +1,12 @@
+{
+    "version": "1.0.0",
+    "message": "^0[^5Jc-carwipe^0] ^0new version ^2available^0: ^3NEW ^0- you are on ^1OLD^0, ^3BEHIND^0 release(s) behind",
+    "lastVersion": "^0[^5Jc-carwipe^0] ^0Running ^2latest ^0version",
+    "download": "https://portal.cfx.re/assets/granted-assets?search=jc-carwipe",
+    "changelog": {
+        "1.0.0": [
+            "Init version"
+        ]
+    },
+    "changes": "Changes in this update: \n - Init version"
+}
