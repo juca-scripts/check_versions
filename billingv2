@@ -1,0 +1,16 @@
+{
+    "version": "1.0.1",
+    "message": "^0[^5Jc-billingv2^0] ^0new version ^2available^0: ^3NEW ^0- you are on ^1OLD^0, ^3BEHIND^0 release(s) behind",
+    "lastVersion": "^0[^5Jc-billingv2^0] ^0Running ^2latest ^0version",
+    "download": "https://portal.cfx.re/assets/granted-assets?search=jc-billingv2",
+    "changelog": {
+        "1.0.1": [
+            "Themed dropdown for the player select, replacing the native one",
+            "Remove the default number input spinner"
+        ],
+        "1.0.0": [
+            "Init version"
+        ]
+    },
+    "changes": "Changes in this update: \n - Themed dropdown for the player select, replacing the native one\n - Remove the default number input spinner"
+}
