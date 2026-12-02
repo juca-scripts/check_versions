@@ -1,0 +1,25 @@
+{
+    "version": "1.0.2",
+    "message": "^0[^5Jc-smartphone^0] ^0new version ^2available^0: ^3NEW ^0- you are on ^1OLD^0, ^3BEHIND^0 release(s) behind",
+    "lastVersion": "^0[^5Jc-smartphone^0] ^0Running ^2latest ^0version",
+    "download": "https://portal.cfx.re/assets/granted-assets?search=jc-smartphone",
+    "changelog": {
+        "1.0.2": [
+            "Music now plays only local audio files placed in the new music folder and listed in Config.Music.songs",
+            "Removed radio stations, playing links and the Jamendo song search",
+            "Removed custom ringtones from a URL"
+        ],
+        "1.0.1": [
+            "Replaced every third-party brand and feature name with JC Phone's own: Face Unlock, Beam, App Market, Tracker, Live Island, JC Cloud and more",
+            "Redesigned the phone frame, the setup welcome screen and the system and social app icons",
+            "Saved settings, home screens, backups and listings move to the new names automatically",
+            "Removed the default radio stations",
+            "Fixed the Garage app showing every vehicle as out with jg-advancedgarages or cd_garage",
+            "Added the open source license notices to LICENSE.txt"
+        ],
+        "1.0.0": [
+            "Init version"
+        ]
+    },
+    "changes": "Changes in this update: \n - Music now plays only local audio files placed in the new music folder and listed in Config.Music.songs\n - Removed radio stations, playing links and the Jamendo song search\n - Removed custom ringtones from a URL"
+}
