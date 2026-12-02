@@ -1,0 +1,17 @@
+{
+    "version": "1.0.1",
+    "message": "^0[^5Jc-banking^0] ^0new version ^2available^0: ^3NEW ^0- you are on ^1OLD^0, ^3BEHIND^0 release(s) behind",
+    "lastVersion": "^0[^5Jc-banking^0] ^0Running ^2latest ^0version",
+    "download": "https://portal.cfx.re/assets/granted-assets?search=jc-banking",
+    "changelog": {
+        "1.0.1": [
+            "Answer to qb-management, esx_society and qb-banking, so boss menus and job scripts reach the society accounts with no bridge to edit",
+            "Detect the society resource by its API instead of its name, which fixes the society tab on servers running qb-management 2.x, where the money exports no longer exist",
+            "Create the police, ambulance and mechanic society accounts on the first start"
+        ],
+        "1.0.0": [
+            "Init version"
+        ]
+    },
+    "changes": "Changes in this update: \n - Answer to qb-management, esx_society and qb-banking, so boss menus and job scripts reach the society accounts with no bridge to edit\n - Detect the society resource by its API instead of its name, which fixes the society tab on servers running qb-management 2.x, where the money exports no longer exist\n - Create the police, ambulance and mechanic society accounts on the first start"
+}
