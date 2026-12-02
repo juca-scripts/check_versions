@@ -1,0 +1,37 @@
+{
+    "version": "1.1.5",
+    "message": "^0[^5Jc-admin-jobmenu^0] ^0new version ^2available^0: ^3NEW ^0- you are on ^1OLD^0, ^3BEHIND^0 release(s) behind",
+    "lastVersion": "^0[^5Jc-admin-jobmenu^0] ^0Running ^2latest ^0version",
+    "download": "https://portal.cfx.re/assets/granted-assets?search=jc-admin-jobmenu",
+    "changelog": {
+        "1.1.5": [
+            "Version checker rewritten: numeric comparison and every change released after your version"
+        ],
+        "1.1.4": [
+            "Multijob support on fire: the job is removed from the multijob resource for online and offline players",
+            "Console diagnostics for the multijob integration, `jobmenu_multijob <identifier>` prints the real tables and rows",
+            "Public export `RemoveFromMultijobs` so other resources can trigger the same cleanup"
+        ],
+        "1.1.3": [
+            "Fix the employee list coming back empty while the counter showed employees",
+            "Grades stored as text by other scripts no longer empty the list",
+            "Employee and job counters now agree with each other"
+        ],
+        "1.1.2": [
+            "Fix the fire button being clipped out of the actions column",
+            "Fix modals closing when selecting text inside an input"
+        ],
+        "1.1.1": [
+            "Search by character name is no longer case sensitive",
+            "Search also matches the full name and the Steam name"
+        ],
+        "1.1.0": [
+            "New Vue interface with sortable, searchable and paginated tables",
+            "Hire dialog lists connected players before any search"
+        ],
+        "1.0.0": [
+            "Init version"
+        ]
+    },
+    "changes": "Changes in this update: \n - Version checker rewritten: numeric comparison and every change released after your version"
+}
