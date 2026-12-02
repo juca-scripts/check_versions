@@ -1,0 +1,23 @@
+{
+    "version": "1.0.2",
+    "message": "^0[^5Jc-propshot^0] ^0new version ^2available^0: ^3NEW ^0- you are on ^1OLD^0, ^3BEHIND^0 release(s) behind",
+    "lastVersion": "^0[^5Jc-propshot^0] ^0Running ^2latest ^0version",
+    "download": "https://portal.cfx.re/assets/granted-assets?search=jc-propshot",
+    "changelog": {
+        "1.0.2": [
+            "Fixed the automatic start taking whichever admin it found first into the studio",
+            "With more than one admin in game it now moves nobody, and Config.AutoStartFor names who it may take",
+            "Added /propshotstop, which ends the batch whoever it belongs to",
+            "\"A session is already running\" now says whose it is",
+            "Props are turned so their longest side always meets the camera the same way, whichever way the model was built"
+        ],
+        "1.0.1": [
+            "Added webp support: choose png or webp in Config.Image.encoding",
+            "webp keeps the same transparency and weighs about a third of the png"
+        ],
+        "1.0.0": [
+            "Init version"
+        ]
+    },
+    "changes": "Changes in this update: \n - Fixed the automatic start taking whichever admin it found first into the studio\n - With more than one admin in game it now moves nobody, and Config.AutoStartFor names who it may take\n - Added /propshotstop, which ends the batch whoever it belongs to\n - \"A session is already running\" now says whose it is\n - Props are turned so their longest side always meets the camera the same way, whichever way the model was built"
+}
