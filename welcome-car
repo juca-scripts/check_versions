@@ -1,0 +1,20 @@
+{
+    "version": "1.0.2",
+    "message": "^0[^5Jc-welcome-car^0] ^0new version ^2available^0: ^3NEW ^0- you are on ^1OLD^0, ^3BEHIND^0 release(s) behind",
+    "lastVersion": "^0[^5Jc-welcome-car^0] ^0Running ^2latest ^0version",
+    "download": "https://portal.cfx.re/assets/granted-assets?search=jc-welcome-car",
+    "changelog": {
+        "1.0.2": [
+            "Panel colours can be changed from the config (Config.UI.Colors)"
+        ],
+        "1.0.1": [
+            "Optional welcome money paid together with the vehicle (Config.Money, off by default)",
+            "The player is notified of the amount received",
+            "Fixed the script not loading on QBox servers without a qb-core folder"
+        ],
+        "1.0.0": [
+            "Init version"
+        ]
+    },
+    "changes": "Changes in this update: \n - Panel colours can be changed from the config (Config.UI.Colors)"
+}
