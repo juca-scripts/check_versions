@@ -1,0 +1,26 @@
+{
+    "version": "1.0.1",
+    "message": "^0[^5Jc-economy-audit^0] ^0new version ^2available^0: ^3NEW ^0- you are on ^1OLD^0, ^3BEHIND^0 release(s) behind",
+    "lastVersion": "^0[^5Jc-economy-audit^0] ^0Running ^2latest ^0version",
+    "download": "https://portal.cfx.re/assets/granted-assets?search=jc-economy-audit",
+    "changelog": {
+        "1.0.1": [
+            "**Item movements are now captured on every QBCore inventory**, not only on ox_inventory. QBCore keeps the player's items in `PlayerData` and any inventory has to write them back there, so the movements are read from that instead of from a wrapper per inventory: qb-inventory, qs-inventory, ak47_inventory, codem and origen all work with nothing to configure",
+            "ox_inventory keeps its own hooks and is never replaced by this: they say *why* a movement happened and a comparison cannot",
+            "**The QBCore paycheck is recognised.** QBCore pays wages with no reason attached, so every wage was landing as `unknown`; it is now identified by the amount, which is exactly the payment of the player's job grade",
+            "**New Reason column in the Character tab.** It shows what each script reported, and `not reported` for the ones that report nothing, so you can see at a glance which of your scripts to fix",
+            "Movements now name the resource that reported them instead of always saying `unknown`",
+            "`Config.Duping.WatchItems` ships with the five base game weapons instead of empty, so item duplication is watched out of the box. `Config.Duping.PerItem` gives them a sane limit of their own",
+            "Item names are matched without regard to case, so a config that says `weapon_pistol` finds ox_inventory's `WEAPON_PISTOL`",
+            "The stock conservation check now switches itself off when item movements are not being captured, instead of reading an empty history as \"nobody ever gained anything\" and reporting honest players",
+            "Fixed: a player's whole inventory was reported as gained every time they logged in, on inventories that load it after the character",
+            "Fixed: a player who left without the server noticing could have their next movements written under the name of whoever took their slot",
+            "Fixed: the amount column ran into the one next to it in the movements table",
+            "Startup warnings now say what is actually missing instead of what was not found"
+        ],
+        "1.0.0": [
+            "First release"
+        ]
+    },
+    "changes": "Changes in this update: \n - **Item movements are now captured on every QBCore inventory**, not only on ox_inventory. QBCore keeps the player's items in `PlayerData` and any inventory has to write them back there, so the movements are read from that instead of from a wrapper per inventory: qb-inventory, qs-inventory, ak47_inventory, codem and origen all work with nothing to configure\n - ox_inventory keeps its own hooks and is never replaced by this: they say *why* a movement happened and a comparison cannot\n - **The QBCore paycheck is recognised.** QBCore pays wages with no reason attached, so every wage was landing as `unknown`; it is now identified by the amount, which is exactly the payment of the player's job grade\n - **New Reason column in the Character tab.** It shows what each script reported, and `not reported` for the ones that report nothing, so you can see at a glance which of your scripts to fix\n - Movements now name the resource that reported them instead of always saying `unknown`\n - `Config.Duping.WatchItems` ships with the five base game weapons instead of empty, so item duplication is watched out of the box. `Config.Duping.PerItem` gives them a sane limit of their own\n - Item names are matched without regard to case, so a config that says `weapon_pistol` finds ox_inventory's `WEAPON_PISTOL`\n - The stock conservation check now switches itself off when item movements are not being captured, instead of reading an empty history as \"nobody ever gained anything\" and reporting honest players\n - Fixed: a player's whole inventory was reported as gained every time they logged in, on inventories that load it after the character\n - Fixed: a player who left without the server noticing could have their next movements written under the name of whoever took their slot\n - Fixed: the amount column ran into the one next to it in the movements table\n - Startup warnings now say what is actually missing instead of what was not found"
+}
